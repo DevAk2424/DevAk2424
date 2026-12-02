@@ -2,7 +2,7 @@
 
 **Backend + AI agents | Java, Python, Kafka**
 
-Java Full Stack Developer with 5 years of experience building microservices and React single-page applications, and shipping AI agents into production. Currently at JPMorgan Chase.
+Java Full Stack Developer with 4+ years of experience building microservices and React single-page applications, and shipping AI agents into production. Currently at JPMorgan Chase.
 
 ## What I do
 
