@@ -2,7 +2,7 @@
 
 **Backend + AI agents | Java, Python, Kafka**
 
-Java Full Stack Developer with 5 years of experience building microservices and React single-page applications, and shipping AI agents into production. Currently at JPMorgan Chase, where I build Marketing Connect — the card-marketing campaign intake platform — and the AI agent that authors compliant footnotes for card offers.
+Java Full Stack Developer with 5 years of experience building microservices and React single-page applications, and shipping AI agents into production. Currently at JPMorgan Chase.
 
 ## What I do
 
@@ -13,7 +13,7 @@ Java Full Stack Developer with 5 years of experience building microservices and 
 
 ## Where I've worked
 
-- **JPMorgan Chase** — Marketing Connect, AI footnote agent
+- **JPMorgan Chase**
 - **Verizon**
 - **Axtria** (India)
 - **Cognizant** (India)
