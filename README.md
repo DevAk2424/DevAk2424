@@ -25,7 +25,6 @@ Java Full Stack Developer with 4+ years of experience building microservices and
 
 ## Links
 
-- 🌐 Portfolio: https://akshayk.pages.dev
 - 📧 saiakshay15kk@gmail.com
 
 ---
